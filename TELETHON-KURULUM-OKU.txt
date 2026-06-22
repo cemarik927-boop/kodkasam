@@ -1,0 +1,24 @@
+KodKasam Telethon gerçek veri kurulumu
+
+1) my.telegram.org üzerinden yeni API HASH al.
+   Eski api_hash'i sohbet içinde paylaştığın için güvenlik amacıyla yenisini kullanman önerilir.
+
+2) work/tg-panel-ui-secrets/bot.env dosyasını Not Defteri ile aç.
+   Şu alanları doldur:
+
+   TELETHON_API_ID=30800462
+   TELETHON_API_HASH=BURAYA_YENI_API_HASH_YAZ
+   TELETHON_CHANNEL=-1003822848876
+
+3) tg-panel-ui klasörünün içindeki TELETHON-GIRIS-YAP.bat dosyasını çalıştır.
+   Telefon numarası, Telegram kodu ve varsa 2FA şifreni gir.
+
+4) Giriş başarılı olunca tg-panel-ui klasöründe kodkasam_session.session oluşur.
+
+5) SUNUCUYU-BASLAT.bat ile paneli aç.
+   Son Gönderiler bölümü artık Telethon ile gerçek gönderileri, görüntülenme ve iletme sayılarını çeker.
+
+Not:
+- Bot mesaj göndermeye devam eder.
+- Telethon sadece gerçek kanal verilerini okumak için kullanılır.
+- Telegram hesabın KodKasam kanalında admin/üye olmalı.

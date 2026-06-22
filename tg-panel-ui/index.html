@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TG Yönetim Paneli</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <header class="brand-row">
+        <div class="brand-mark" aria-hidden="true">✈</div>
+        <strong>TG Yönetim Paneli</strong>
+        <button class="icon-btn" aria-label="Menü">☰</button>
+      </header>
+      <section class="channel-nav" aria-label="Kanallar">
+        <div class="nav-label"><span>Kanallar</span><b>1</b><button class="tiny-btn" aria-label="Kanal ekle">+</button></div>
+        <button class="channel-item active" data-handle="https://web.telegram.org/a/#-1003822848876"><span class="channel-icon blue">✈</span><span><strong>KodKasam</strong><small class="live-subscriber-label">Abone sayısı alınıyor</small></span></button>
+        <button class="add-channel">Kanal Ekle <span>+</span></button>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <header class="topbar">
+        <div>
+          <div class="title-line"><h1>Kodkasam</h1><span>⌁</span></div>
+          <p>Kanal Adresi: <a class="channel-link" href="https://web.telegram.org/a/#-1003822848876" target="_blank" rel="noopener">https://web.telegram.org/a/#-1003822848876</a></p>
+        </div>
+        <div class="actions"><span class="status-dot">Bot: Aktif</span><a class="primary small" href="https://web.telegram.org/a/#-1003822848876" target="_blank" rel="noopener">⚙ Kanalı Aç</a></div>
+      </header>
+
+      <div class="content-grid">
+        <section class="main-panel">
+          <div class="metrics">
+            <article class="metric-card"><span class="metric-icon team">👥</span><div><small>Toplam Abone</small><strong id="subscriber-count">Yükleniyor</strong><em id="subscriber-note">Telegramdan alınıyor</em></div></article>
+            <article class="metric-card"><span class="metric-icon send">✈</span><div><small>Panelden Gönderilen</small><strong id="sent-count">Yükleniyor</strong><em id="sent-note">Yerel kayıt</em></div></article>
+            <article class="metric-card"><span class="metric-icon eye">◉</span><div><small>Kanal ID</small><strong id="channel-chat-id">Yükleniyor</strong><em id="channel-note">Telegram kanal kimliği</em></div></article>
+            <article class="metric-card"><span class="metric-icon graph">▰</span><div><small>Bot Durumu</small><strong id="bot-status">Yükleniyor</strong><em id="bot-note">Telegram bağlantısı</em></div></article>
+          </div>
+
+          <article class="chart-card">
+            <div class="card-head"><h2>Canlı Abone Durumu</h2><button class="select-btn">Telegram</button></div>
+            <div class="chart-wrap">
+              <svg class="chart" viewBox="0 0 760 260" role="img" aria-label="Son yedi güne ait abone grafiği">
+                <g class="grid"><path d="M55 40H735M55 88H735M55 136H735M55 184H735M55 232H735"/></g>
+                <g class="axis-labels">
+                  <text x="8" y="44">90K</text><text x="8" y="92">85K</text><text x="8" y="140">80K</text><text x="8" y="188">75K</text><text x="8" y="236">70K</text>
+                  <text x="55" y="255">22 May</text><text x="168" y="255">23 May</text><text x="281" y="255">24 May</text><text x="394" y="255">25 May</text><text x="507" y="255">26 May</text><text x="620" y="255">27 May</text><text x="705" y="255">28 May</text>
+                </g>
+                <path class="chart-glow" d="M55 184 C124 171,126 168,168 160 S244 148,281 144 S356 133,394 128 S470 118,507 112 S584 96,620 88 S695 67,735 62"/>
+                <path class="chart-line" d="M55 184 C124 171,126 168,168 160 S244 148,281 144 S356 133,394 128 S470 118,507 112 S584 96,620 88 S695 67,735 62"/>
+                <g class="points"><circle cx="55" cy="184" r="5"/><circle cx="168" cy="160" r="5"/><circle cx="281" cy="144" r="5"/><circle cx="394" cy="128" r="5"/><circle cx="507" cy="112" r="5"/><circle cx="620" cy="88" r="5"/><circle cx="735" cy="62" r="5"/></g>
+                <g class="tooltip"><rect x="692" y="19" width="64" height="28" rx="6"/><text id="chart-current-count" x="705" y="38">...</text></g>
+              </svg>
+            </div>
+          </article>
+
+          <article class="table-card">
+            <div class="card-head"><h2>Son Gönderiler</h2></div>
+            <table>
+              <thead><tr><th>Gönderi</th><th>Tarih</th><th>Görüntülenme</th><th>Etkileşim</th></tr></thead>
+              <tbody id="recent-posts-body">
+                <tr><td colspan="4">Gerçek gönderiler yükleniyor...</td></tr>
+              </tbody>
+            </table>
+            <a href="#" class="table-link">Gerçek veriler: Telethon / Panel kaydı</a>
+          </article>
+        </section>
+
+        <aside class="composer-card">
+          <h2>Bot Mesaj Gönder</h2>
+          <div class="info-banner">ⓘ Mesajlar, bağlı bot aracılığıyla kanalınıza gönderilecektir.</div>
+          <label>Hedef Kanal</label>
+          <div class="target-card"><span class="channel-icon blue">✈</span><span><strong>Kodkasam</strong><small>https://web.telegram.org/a/#-1003822848876</small></span></div>
+          <label for="message">Mesaj İçeriği</label>
+          <textarea id="message" placeholder="Mesajınızı buraya yazın..."></textarea>
+          <div class="toolbar" aria-label="Mesaj biçimlendirme"><button title="Kalın">B</button><button title="İtalik"><i>I</i></button><button title="Altı çizili"><u>U</u></button><button title="Bağlantı">⌁</button><button title="Kod">&lt;&gt;</button><button title="Liste">☷</button></div>
+          <label>Medya (isteğe bağlı)</label>
+          <input id="media-file" type="file" accept="image/*,video/*,.gif,.pdf,.zip,.rar,.txt,.doc,.docx,.xls,.xlsx" hidden>
+          <label class="dropzone" for="media-file">⇧ <strong>Dosya seç</strong> veya sürükle<small class="file-label">Fotoğraf, video, gif veya dosya</small></label>
+          <label>Gönderi Seçenekleri</label>
+          <div class="check-row"><input id="silent" type="checkbox"><label for="silent">Sessiz gönder (bildirim gönderme)</label></div>
+          <div class="schedule-row"><div class="check-row"><input id="schedule" type="checkbox"><label for="schedule">Zamanla</label></div><input id="schedule-date" class="input-btn" type="date"><input id="schedule-time" class="input-btn" type="time"></div>
+          <div class="send-row"><button class="primary send-button">✈ Mesaj Gönder</button><button class="primary dropdown" aria-label="Gönderim seçenekleri">⌄</button></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <script src="./script.js?v=4"></script>
+</body>
+</html>
+
+
+

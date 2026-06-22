@@ -1,0 +1,71 @@
+﻿# Kodkasam Telegram Paneli - Sabit Bilgisayar Kurulumu
+
+Bu klasor, Kodkasam Telegram kanalina bot uzerinden mesaj gonderen yerel paneldir.
+
+## 1. Paneli sabit bilgisayarda calistirma
+
+Cift tikla:
+
+- `sunucu-acik-kalsin.bat`
+
+Bu pencere acik kaldigi surece panel calisir.
+
+Ayni bilgisayardan acmak icin:
+
+- `http://127.0.0.1:4180/`
+
+Yerel agdaki baska cihazdan acmak icin:
+
+- Sabit bilgisayarin yerel IP adresini ogren.
+- Ornek: `http://192.168.1.25:4180/`
+
+## 2. Bilgisayar acilinca otomatik baslatma
+
+Cift tikla:
+
+- `otomatik-baslatma-kur.bat`
+
+Bu islemden sonra Windows kullanici oturumu acildiginda panel sunucusu otomatik baslar.
+
+Kaldirmak icin:
+
+- `otomatik-baslatma-kaldir.bat`
+
+## 3. Telegram sartlari
+
+Botun Kodkasam kanalinda yonetici olmasi gerekir.
+Bot yonetici degilse Telegram mesaji reddeder.
+
+## 4. Guvenlik
+
+Panel su anda yerel ag icin uygundur. Internet'e dogrudan acma.
+Internet disindan erisim gerekiyorsa daha guvenli yol:
+
+- Tailscale
+- ZeroTier
+- Cloudflare Tunnel + Access
+
+Port yonlendirme ile herkese acarsan, paneli bulan biri kanalina mesaj gonderebilir.
+
+## 5. Bot ayarlari
+
+Bot token ve kanal ID su gizli dosyada durur:
+
+- `..\..\work\tg-panel-ui-secrets\bot.env`
+
+Token daha once paylasildiysa BotFather uzerinden yenilemen onerilir.
+
+## 6. Uygulama gibi acma
+
+Cift tikla:
+
+- `uygulama-olarak-ac.bat`
+
+Bu dosya sunucuyu arka planda baslatir ve paneli Chrome/Edge app penceresi gibi acar.
+Adres cubugu ve normal tarayici sekmeleri gorunmez.
+
+Masaustune kisayol eklemek icin bir kez cift tikla:
+
+- `masaustu-kisayol-olustur.bat`
+
+Sonra masaustundeki `Kodkasam Panel` kisayolundan acabilirsin.

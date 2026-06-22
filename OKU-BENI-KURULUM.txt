@@ -1,0 +1,24 @@
+﻿TG PANEL - SUNUCU BILGISAYARINA KURULUM
+
+1) Bu klasoru komple eski/sunucu bilgisayara kopyala.
+
+2) Eski bilgisayarda SUNUCUYU-BASLAT.bat dosyasina cift tikla.
+   Siyah pencere acik kalmali. Kapatirsan panel de kapanir.
+
+3) Ayni agdaki diger cihazlardan paneli ac:
+   http://192.168.50.226:4180/
+
+4) Panel giris bilgileri:
+   Kullanici adi: tgpanel
+   Sifre: tgpanel643138
+
+5) Sunucu bilgisayarin kendi uzerinde acmak icin:
+   http://127.0.0.1:4180/
+
+6) Windows Guvenlik Duvari izin sorarsa Python icin Ozel Ag izni ver.
+
+7) Bilgisayar uyku moduna gecmemeli.
+   Ayarlar > Sistem > Guc bolumunden uyku modunu kapat.
+
+Not: Telegram bot token ayari bu klasorun icindeki work/tg-panel-ui-secrets/bot.env dosyasindadir. Bu klasoru baskalariyla paylasma.
+
